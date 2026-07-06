@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Restaurants</h1>
+    <%for(let oneRestaurant of resturaunts){ %> <!--loop through restaurants and display names-->
+        <!--Have it so the href for each a tag is linking to /resturaunts/:id. With id being THAT RESTURAUNTS id.-->
+        <a href="/restaurants/<%= oneRestaurant.id %>"><%= oneRestaurant.name %></a>
+    <%} %>
+</body>
+</html>
